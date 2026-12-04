@@ -78,3 +78,56 @@ def test_model_forward_shapes_all_modes() -> None:
         m.eval()
         logits_ev, _ = m(a, b)
         assert logits_ev.shape == (3, 4)
+
+
+def test_k2_restricted_one_step_optimality_and_prefix_or_counterexample() -> None:
+    """Exhaustively verify all 4,096 binary (E, D) tables under T(h,l)=h and the 15/16 prefix-OR counterexample."""
+    def exact_left_proj_count(W: int, e_bits: int, d_bits: int) -> int:
+        # State = (true_carry in {0,1}, last_encoded_state in {0,1})
+        # Start at column 0 with true_carry=0, incoming=s_init=0
+        dp = {(0, 0): 1}
+        for _ in range(W):
+            nxt: dict[tuple[int, int], int] = {}
+            for (c_in, inc_s), cnt in dp.items():
+                for ab in range(4):
+                    a_bit, b_bit = ab >> 1, ab & 1
+                    sum_bit = a_bit ^ b_bit ^ c_in
+                    c_out = (a_bit & b_bit) | ((a_bit ^ b_bit) & c_in)
+                    pred = (d_bits >> (2 * ab + inc_s)) & 1
+                    if pred == sum_bit:
+                        e_s = (e_bits >> ab) & 1
+                        nxt[(c_out, e_s)] = nxt.get((c_out, e_s), 0) + cnt
+            dp = nxt
+        # Zero-padded MSB column (ab=0): sum_bit == c_in
+        total = 0
+        for (c_in, inc_s), cnt in dp.items():
+            pred = (d_bits >> inc_s) & 1
+            if pred == c_in:
+                total += cnt
+        return total
+
+    # Exhaustive sweep over all 16 encoders x 256 decoders (4,096 tables) at W=2 and W=12
+    best_w2 = max(exact_left_proj_count(2, e, d) for e in range(16) for d in range(256))
+    assert best_w2 == 14
+
+    w12_counts = [(exact_left_proj_count(12, e, d), e, d) for e in range(16) for d in range(256)]
+    best_w12 = max(c for c, _, _ in w12_counts)
+    assert best_w12 == 3_028_544
+    # Non-uniqueness: exactly 4 (E, D) pairs achieve 3,028,544 at s_init=0
+    maximizers = [(e, d) for c, e, d in w12_counts if c == best_w12]
+    assert len(maximizers) == 4
+
+    # Prefix-OR counterexample outside T(h,l)=h achieves 15/16 at W=2 (exceeding 14/16)
+    prefix_or_k2 = {
+        "K": 2,
+        "encoder_table": [0, 0, 0, 1],
+        "compose_table": [[0, 1], [1, 1]],
+        "decoder_table": [[0, 1, 1, 0], [1, 0, 0, 1]],
+        "init_state": 0,
+    }
+    exact_or_w2 = sum(
+        1 for a, b in itertools.product(range(4), repeat=2)
+        if symbolic_kogge_stone_add(prefix_or_k2, a, b, 2) == a + b
+    )
+    assert exact_or_w2 == 15
+

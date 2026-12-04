@@ -52,13 +52,13 @@ make reproduce
 ## Summary of Verified Results
 
 - **Main supported descriptive claim:** Across the 34 recorded synthetic instances per arm ($68/68$ entries marked `exact_recovered: true`), `parity_locked_hollow_shell` (PLHS) achieved lower mean normalized reported work $`c = \mathrm{total\_ops}/2^{b/2}`$ than `gpr_uniform_negation` (GPR) at every recorded width:
-  - **Pooled ($`12{:}10{:}8{:}4`$ sample-size weights):** PLHS $`1.09359\sqrt{W}`$ vs. GPR $`1.41240\sqrt{W}`$ ($`\hat{\Delta}_{\mathrm{pool}} = +0.3188`$, $`-22.57\%`$).
-  - **Equal-width ($1/4$ each):** PLHS $`1.1055\sqrt{W}`$ vs. GPR $`1.4501\sqrt{W}`$ ($`\hat{\Delta}_{\mathrm{eq}} = +0.3446`$, $`-23.77\%`$).
+  - **Pooled ($`12{:}10{:}8{:}4`$ sample-size weights):** PLHS dimensionless mean $1.09359$ vs. GPR $1.41240$ ($`\hat{\Delta}_{\mathrm{pool}} = +0.3188`$, $`-22.57\%`$).
+  - **Equal-width ($1/4$ each):** PLHS dimensionless mean $1.1055$ vs. GPR $1.4501$ ($`\hat{\Delta}_{\mathrm{eq}} = +0.3446`$, $`-23.77\%`$).
 - **Conditional uncertainty (working-model independent arms, $`B = 100{,}000`$, seed `20261203`):**
   - PLHS pooled width-stratified percentile bootstrap 95% CI: $[0.920, 1.275]$ (BCa: $[0.926, 1.281]$).
   - $`\Delta_{\mathrm{pool}}`$ width-stratified percentile bootstrap 95% CI: $[+0.0190, +0.6301]$; stratified Welch $t = 1.925$ ($`\nu = 43.0`$, $p = 0.0608$); within-width permutation $p = 0.0541$.
   - **Unverified index-alignment sensitivity:** Because no instance IDs, seeds, or target positions are recorded, pairing is unidentified. Aligning by array index yields negative correlation in three widths and pooled $`r_{\mathrm{idx}} = -0.336`$, inflating SE and shifting the 95% bootstrap CI to $[-0.0322, +0.6830]$ (unstratified paired $`t_{33} = 1.718`$, $p = 0.0952$).
-- **Baseline vs. published heuristic constants:** PLHS's 95% CI $[0.920, 1.275]$ contains Zhu et al.'s (2019) 1D asymptotic constant $`1.253\sqrt{W}`$, and finite $W$ sample means from an undocumented instance distribution cannot establish asymptotic improvement over Galbraith-Ruprai ($`1.361\sqrt{W}`$), Zhang-Hu-Xu ($`1.338\sqrt{W}`$), or Zhu et al. ($`1.253\sqrt{W}`$).
+- **Baseline vs. published heuristic constants:** PLHS's 95% CI $[0.920, 1.275]$ contains Zhu et al.'s (2019) 1D asymptotic leading constant $1.253$, and finite $W$ sample means from an undocumented instance distribution cannot establish asymptotic improvement over Galbraith-Ruprai ($1.361$), Zhang-Hu-Xu ($1.338$), or Zhu et al. ($1.253$).
 - **Methodological safeguards:** The manuscript separates Galbraith-Ruprai (2010), Galbraith-Pollard-Ruprai (2013), Zhang-Hu-Xu (2013), and Zhu et al. (2019); qualifies work-unit and DP-lag accounting; documents three IEEE-754 round-half-to-even median discrepancies; uses contrast-level inverse-variance weighting; separates conditional abstract probability propositions from heuristic conjectures; and reports Clopper-Pearson upper failure bounds ($`8.43\%`$ per arm at 95% confidence for $0/34$ observed failures).
 
 ## Preprint and Archive Options Comparison

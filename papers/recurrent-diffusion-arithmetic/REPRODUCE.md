@@ -12,18 +12,17 @@ uv pip install --no-deps --python .venv/bin/python -e .
 
 *(If offline with a populated `uv` cache containing `torch`, `numpy`, `sympy`, `pytest`, add `--offline`.)*
 
-## 2. Unit Tests & Bibliography Verification (~2 s, CPU)
+## 2. Unit Tests (~2 s, CPU)
 
 ```bash
 .venv/bin/pytest -v
-.venv/bin/python scripts/verify_bibliography.py
 ```
 
-Expected: `4 passed` (`curves`, `zero-leakage / init-digest / NFE accounting`, `Clopper-Pearson / Wilson / McNemar`, `adversarial wrap & EC ALU op counts`) and `OK: 22 cited keys verified against 22 BibTeX entries and BIBLIOGRAPHY_VERIFICATION.md (missing=0, uncited=0)`.
+Expected: `4 passed` (`curves`, `zero-leakage / init-digest / NFE accounting`, `Clopper-Pearson / Wilson / McNemar`, `adversarial wrap & EC ALU op counts`).
 
-## 3. Reproduce Frozen Stage 1–2 Diagnostics (~15 min, RTX 4070 Ti)
+## 3. Reproduce Frozen Stage 1-2 Diagnostics (~15 min, RTX 4070 Ti)
 
-Requires read-only access to the frozen Stage 1–2 `.pt` checkpoints (or specify `--source-root <DIR>`):
+Requires local access to the frozen Stage 1-2 `.pt` checkpoints (specify `--source-root <DIR>`), or see Section 5 to load the public `safetensors` checkpoints directly from Hugging Face:
 
 ```bash
 .venv/bin/python scripts/reproduce_and_diagnose_frozen.py \
@@ -31,11 +30,11 @@ Requires read-only access to the frozen Stage 1–2 `.pt` checkpoints (or specif
   --out data/results/frozen_repro_and_diagnostics.json
 ```
 
-This asserts exact SHA-256 checksums against `data/provenance_manifest.json` before loading, evaluates fresh locked operand seeds across `w ∈ {16, 32, 48, 64, 128, 256_secp256k1, 256_rand8}`, runs wrap/no-wrap & shifted-start adversarial forensics, replays all `24,384` oracle EC calls at `w=32`, and measures synchronized CUDA wall-clock latency across `(K, S, R)`.
+This asserts exact SHA-256 checksums against `data/provenance_manifest.json` before loading, evaluates fresh locked operand seeds across `w in {16, 32, 48, 64, 128, 256_secp256k1, 256_rand8}`, runs wrap/no-wrap & shifted-start adversarial forensics, replays all `24,384` oracle EC calls at `w=32`, and measures synchronized CUDA wall-clock latency across `(K, S, R)`.
 
-## 4. Run 3-Seed Matched Direct Sum-Bit Causal Control (~35–40 min, RTX 4070 Ti)
+## 4. Run 3-Seed Matched Direct Sum-Bit Causal Control (~35-40 min, RTX 4070 Ti)
 
-Trains all 14 controlled runs (`Full_LoopedCarry` and `Ablation_NoShortConv` × `{diffusion_t2t, direct_sum}` × 3 seeds `{2026, 2027, 2028}`, plus `mask_only` on seed `2026`) with asserted bit-identical `initial_param_sha256` and `batch_stream_sha256`:
+Trains all 14 controlled runs (`Full_LoopedCarry` and `Ablation_NoShortConv` x `{diffusion_t2t, direct_sum}` x 3 seeds `{2026, 2027, 2028}`, plus `mask_only` on seed `2026`) with asserted bit-identical `initial_param_sha256` and `batch_stream_sha256`:
 
 ```bash
 .venv/bin/python scripts/run_matched_control.py \
@@ -48,7 +47,30 @@ Trains all 14 controlled runs (`Full_LoopedCarry` and `Ablation_NoShortConv` × 
 
 *(For a quick CPU/GPU smoke test of the training harness, pass `--steps 20 --seeds 2026 --archs Full_LoopedCarry --include-mask-only-seed 2026`.)*
 
-## 5. Regenerate PGFPlots Data, LaTeX Tables, and Manuscript PDF (~10 s)
+## 5. Load & Smoke-Test Public Hugging Face Models
+
+The 18 packaged `safetensors` checkpoints (`model.py`, `example_inference.py`, `models_manifest.json`, and per-model `config.json`) are hosted publicly at `https://huggingface.co/FloorIsAwake/recurrent-diffusion-arithmetic` (verified snapshot `f2c371f611a0eaa7bb7003ce8cae525609eb9817`, latest card revision `172dabcef10c0ce494eab65df8bca2631a06059c`):
+
+```bash
+.venv/bin/python -c '
+from huggingface_hub import snapshot_download
+d = snapshot_download("FloorIsAwake/recurrent-diffusion-arithmetic", revision="f2c371f611a0eaa7bb7003ce8cae525609eb9817")
+print("Downloaded to:", d)
+'
+```
+
+Then run `example_inference.py` from the downloaded snapshot directory:
+
+```bash
+.venv/bin/python <downloaded_dir>/example_inference.py \
+  --model-id stage12_full_looped_carry \
+  --revision f2c371f611a0eaa7bb7003ce8cae525609eb9817 \
+  --num-loops 6
+```
+
+## 6. Regenerate PGFPlots Data, Bibliography Check, and Manuscript PDF (Local LaTeX-Source Checkout Only)
+
+Because `paper/main.tex` and `paper/references.bib` are gitignored (only the compiled `paper/main.pdf` is tracked in git), the bibliography verifier and PDF rebuild commands below apply only to a local checkout that includes the editable LaTeX sources:
 
 ```bash
 .venv/bin/python scripts/generate_figures.py
@@ -60,15 +82,4 @@ pdflatex -interaction=nonstopmode -halt-on-error main.tex
 pdflatex -interaction=nonstopmode -halt-on-error main.tex
 ```
 
-Output: `paper/main.pdf` (16 pages).
-
-## 6. Load & Smoke-Test Uploaded Private Hugging Face Models
-
-Requires Hugging Face credentials with access to the private repository `FloorIsAwake/recurrent-diffusion-arithmetic` (pinned revision `f2c371f611a0eaa7bb7003ce8cae525609eb9817`):
-
-```bash
-.venv/bin/python runs/hf_staging/example_inference.py \
-  --model-id stage12_full_looped_carry \
-  --revision f2c371f611a0eaa7bb7003ce8cae525609eb9817 \
-  --num-loops 6
-```
+Expected: `OK: 24 cited keys verified against 24 BibTeX entries and BIBLIOGRAPHY_VERIFICATION.md (missing=0, uncited=0)` and `paper/main.pdf` (16 pages).
