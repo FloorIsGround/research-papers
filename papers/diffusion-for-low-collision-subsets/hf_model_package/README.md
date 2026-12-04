@@ -12,7 +12,7 @@ tags:
 
 ## Model Summary
 
-This repository hosts reproducibly retrained `safetensors` checkpoints of **`SmallJumpDiffusion`**, a compact 1D residual convolutional masked-unmasking generator conditioned on `O(M log M)` FFT triple-correlation collision pressure, trained to sample low-collision finite integer subsets `A` of `{1, ..., 512}` with fixed cardinality `J = 48`. These checkpoints accompany the technical paper *When Does Diffusion Amortize Combinatorial Subset Design? A Mathematical Analysis and Empirical Audit of Low-Collision Integer Subsets*.
+This repository hosts reproducibly retrained `safetensors` checkpoints of **`SmallJumpDiffusion`**, a compact 1D residual convolutional masked-unmasking generator conditioned on `O(M log M)` FFT triple-correlation collision pressure, trained to sample low-collision finite integer subsets `A` of `{1, ..., 512}` with fixed cardinality `J = 48`. These checkpoints accompany the technical paper *[When Does Diffusion Amortize Combinatorial Subset Design? A Mathematical Analysis and Empirical Audit of Low-Collision Integer Subsets](https://github.com/FloorIsGround/research-papers/blob/main/papers/diffusion-for-low-collision-subsets/paper/main.pdf)* ([code & reproduction suite](https://github.com/FloorIsGround/research-papers/tree/main/papers/diffusion-for-low-collision-subsets), part of the [research-papers collection](https://github.com/FloorIsGround/research-papers)).
 
 > **Important Provenance Note:** The original exploratory script (`diffusion_jump_amortization.py`) recorded aggregate metrics in `diffusion_jump_amortization.json` without saving model weights. The weights packaged here are **reproducibly retrained checkpoints** (training seed `202612`, 120 SA-1200 teacher subsets, 400 AdamW steps), and their measured metrics are reported separately from the original run below.
 
@@ -52,13 +52,14 @@ Evaluated at `M = 512`, `J = 48`, `steps = 16`, `temp = 0.6`:
 | Run / Method | Weights Saved | Mean `total_4cyc` | Mean Composite Energy | Notes |
 |---|---:|---:|---:|---|
 | Original reported run (`diffusion_jump_amortization.json`, `n=24`) | No | `1681.29` | `1737.99` | Historical baseline (no saved checkpoint) |
-| **Retrained `faithful_2fft_repro` (`seed=202612`, `n=24`)** | **Yes** | **`1668.96` ± `21.5`** | **`1726.79` ± `20.31`** | `24/24` unique, `0` exact train matches |
-| Multi-seed audit `2-FFT` (3 seeds, `n=72`) | Seed 0 saved | `1688.96` | `1743.73` ± `10.66` | GPU `B=24`: `0.2342 ms/tbl`; `B=1`: `4.6098 ms` |
-| Multi-seed audit `1-FFT` dedup (3 seeds, `n=72`) | Seed 0 saved | `1668.46` | `1727.43` ± `7.32` | Removes redundant FFT channel (`70,705` params) |
-| Uniform random baseline (`n=72`) | N/A | `2406.31` | `2445.8` | Analytical expectation: `2388.48` 4-cycles |
-| SA-1200 teacher baseline (`n=72`) | N/A | `1643.60` | `1700.1` | Compiled 1-core C99 `-O3`: `0.185 ms/tbl` |
-| 0-param GPU FFT-Greedy (`n=72`) | N/A | `1610.93` | `1669.92` | Zero training; GPU `B=24`: `0.1072 ms/tbl` |
-| Best cached teacher subset (`n=72`) | N/A | `1600.00` | `1656.16` | Zero marginal search cost when 1 subset suffices |
+| **Retrained `faithful_2fft_repro` (`seed=202612`, `n=24`)** | **Yes** | **`1668.96` ± `21.5` (SD)** | **`1726.79` ± `20.31` (SD)** | `24/24` unique, `0` exact train matches |
+| Multi-seed audit `2-FFT` (3 seeds, `n=72`) | Seed 0 saved | `1688.96` | `1743.73` ± `10.66` (95% CI) | GPU `B=24`: `0.2342 ms/tbl`; `B=1`: `4.6098 ms` |
+| Multi-seed audit `1-FFT` dedup (3 seeds, `n=72`) | Seed 0 saved | `1668.46` | `1727.43` ± `7.32` (95% CI) | Removes redundant FFT channel (`70,705` params); GPU `B=24`: `0.2423 ms/tbl` |
+| Uniform random baseline (`n=72`) | N/A | `2406.31` | `2445.80` ± `33.51` (95% CI) | Analytical expectation: `2388.48` 4-cycles |
+| SA-1200 teacher (Python CPU, `n=72`) | N/A | `1643.60` | `1700.10` ± `4.33` (95% CI) | Pure-Python teacher; CPU `B=24`: `51.15 ms/tbl` |
+| SA-1200 compiled C99 `-O3` (1-core CPU, `n=72`) | N/A | `1646.88` | `1703.09` ± `4.31` (95% CI) | 1-core C99 `-O3`; CPU `B=24`: `0.185 ms/tbl`; `B=1`: `0.179 ms/tbl` |
+| 0-param GPU FFT-Greedy (`n=72`) | N/A | `1610.93` | `1669.92` ± `5.58` (95% CI) | Zero training; GPU `B=24`: `0.1072 ms/tbl` |
+| Best cached teacher subset (`n=72`) | N/A | `1600.00` | `1656.16` ± `0.80` (95% CI) | Zero marginal search cost when 1 subset suffices |
 
 ## Quickstart Usage
 

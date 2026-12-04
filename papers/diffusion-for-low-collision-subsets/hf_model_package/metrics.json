@@ -1,7 +1,7 @@
 {
-  "weights_provenance_notice": "The original research run (`runs/new_math/diffusion_jump_amortization.json`) did not save model weights. All safetensors checkpoints in this repository are reproducibly retrained checkpoints trained with the exact same seed (202612), hyperparameters, and SA-1200 teacher generation protocol.",
+  "weights_provenance_notice": "The original research run (`diffusion_jump_amortization.json`) did not save model weights. All safetensors checkpoints in this repository are reproducibly retrained checkpoints trained with the exact same seed (202612), hyperparameters, and SA-1200 teacher generation protocol.",
   "original_reported_run_no_weights_saved": {
-    "source_artifact": "runs/new_math/diffusion_jump_amortization.json",
+    "source_artifact": "diffusion_jump_amortization.json",
     "model_params": 70945,
     "offline_data_gen_s": 5.837,
     "offline_train_s": 0.939,
@@ -69,7 +69,15 @@
       "fft_greedy_0param_energy": 1669.92,
       "fft_greedy_0param_gpu_b24_ms": 0.1072,
       "sa_1200_python_cpu_energy": 1700.1,
-      "random_uniform_energy": 2445.8
+      "random_uniform_energy": 2445.8,
+      "sa_1200_python_cpu_b24_median_ms_per_table": 51.15,
+      "sa_1200_c_o3_1core": {
+        "total_4cyc_mean": 1646.88,
+        "energy_mean": 1703.09,
+        "energy_ci95": 4.31,
+        "cpu_b24_median_ms_per_table": 0.1847,
+        "cpu_b1_median_ms": 0.1789
+      }
     }
   }
 }
