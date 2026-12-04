@@ -1,0 +1,14 @@
+# Keep editable LaTeX sources and build intermediates local-only; track only paper/main.pdf
+paper/*.tex
+paper/*.bib
+paper/Makefile
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.toc
+paper/*.fdb_latexmk
+paper/*.fls
+__pycache__/
+*.pyc

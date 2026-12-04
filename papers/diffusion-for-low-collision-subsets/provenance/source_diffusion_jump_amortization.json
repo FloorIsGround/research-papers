@@ -1,0 +1,51 @@
+{
+  "problem": {
+    "M": 512,
+    "J": 48,
+    "n_train": 120,
+    "n_eval": 24,
+    "sa_teacher_swaps": 1200
+  },
+  "model_params": 70945,
+  "offline_data_gen_s": 5.837,
+  "offline_train_s": 0.939,
+  "methods": {
+    "random_uniform": {
+      "ms_per_table": 0.011,
+      "mean_4cycles": 2413.62,
+      "mean_overshoot_ratio": 1.3326,
+      "mean_energy": 2453.67
+    },
+    "greedy_sidon": {
+      "ms_per_table": 8.931,
+      "mean_4cycles": 1650.5,
+      "mean_overshoot_ratio": 1.4663,
+      "mean_energy": 1706.45
+    },
+    "sa_100_matched_budget": {
+      "ms_per_table": 3.976,
+      "mean_4cycles": 1854.08,
+      "mean_overshoot_ratio": 1.4349,
+      "mean_energy": 1906.31
+    },
+    "sa_1200_oracle": {
+      "ms_per_table": 49.26,
+      "mean_4cycles": 1647.42,
+      "mean_overshoot_ratio": 1.464,
+      "mean_energy": 1703.12
+    },
+    "small_diffusion_16step": {
+      "ms_per_table": 0.251,
+      "mean_4cycles": 1681.29,
+      "mean_overshoot_ratio": 1.4716,
+      "mean_energy": 1737.99
+    },
+    "small_diffusion_plus_100swap": {
+      "ms_per_table": 4.505,
+      "mean_4cycles": 1663.54,
+      "mean_overshoot_ratio": 1.4697,
+      "mean_energy": 1719.95
+    }
+  },
+  "amortization_breakeven_tables_vs_sa1200": 152
+}

@@ -1,0 +1,51 @@
+{
+  "repo_id": "FloorIsAwake/diffusion-for-low-collision-subsets",
+  "repo_url": "https://huggingface.co/FloorIsAwake/diffusion-for-low-collision-subsets",
+  "private_verified_before_upload": true,
+  "private_verified_after_upload": true,
+  "revision": "ca1d98851260cdc78ffd22f8a38c929e6869ac75",
+  "commit_url": "https://huggingface.co/FloorIsAwake/diffusion-for-low-collision-subsets/commit/ca1d98851260cdc78ffd22f8a38c929e6869ac75",
+  "uploaded_files": [
+    "PROVENANCE.md",
+    "README.md",
+    "config.json",
+    "example_inference.py",
+    "metrics.json",
+    "model.py",
+    "requirements.txt",
+    "small_jump_diffusion_m512_j48_1fft.safetensors",
+    "small_jump_diffusion_m512_j48_repro.safetensors"
+  ],
+  "pinned_fetch_smoke_test": {
+    "faithful_2fft_repro": {
+      "filename": "small_jump_diffusion_m512_j48_repro.safetensors",
+      "sha256_verified": true,
+      "num_parameters": 70945,
+      "smoke_batch_size": 8,
+      "mean_total_4cyc": 1675.12,
+      "mean_energy": 1727.1,
+      "sample_0_score": {
+        "sum_4cyc": 579,
+        "diff_4cyc": 1105,
+        "total_4cyc": 1684,
+        "overshoot": 1.4167,
+        "energy": 1734.17
+      }
+    },
+    "deduplicated_1fft": {
+      "filename": "small_jump_diffusion_m512_j48_1fft.safetensors",
+      "sha256_verified": true,
+      "num_parameters": 70705,
+      "smoke_batch_size": 8,
+      "mean_total_4cyc": 1675.88,
+      "mean_energy": 1732.48,
+      "sample_0_score": {
+        "sum_4cyc": 587,
+        "diff_4cyc": 1133,
+        "total_4cyc": 1720,
+        "overshoot": 1.3947,
+        "energy": 1767.63
+      }
+    }
+  }
+}

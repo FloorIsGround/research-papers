@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this audit manuscript, analysis scripts, or aggregate data, please cite this work."
+title: "Statistical and Reproducibility Audit of Recorded Small-Width Elliptic-Curve Scalar-Prediction Probes"
+type: software
+authors:
+  - family-names: "H."
+    given-names: Jace
+date-released: "2026-12-03"
+abstract: "Standalone statistical reanalysis, control-validity audit, and reproducibility assessment of recorded small-width elliptic-curve discrete logarithm probe evaluations."
+keywords:
+  - elliptic curve discrete logarithm problem
+  - statistical audit
+  - reproducibility
+  - discrete diffusion
+  - multiple testing

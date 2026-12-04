@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this manuscript or verification suite, please cite it as below."
+type: article
+title: "Exact Invariant Monomial Strata of Two-Digit p-Ary Carry Polynomials Modulo p^3"
+authors:
+  - family-names: "H."
+    given-names: "Jace"
+date-released: "2026-12-03"
+year: 2026
+keywords:
+  - "Witt vectors"
+  - "p-ary carries"
+  - "Teichmuller lifts"
+  - "reduced polynomials over finite fields"
+  - "group cohomology"
+  - "digit representatives"

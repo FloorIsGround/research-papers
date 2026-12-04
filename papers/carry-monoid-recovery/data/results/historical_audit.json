@@ -1,0 +1,127 @@
+{
+  "provenance_snapshot": "data/provenance/track3_historical_snapshot.json",
+  "part_3a_summary": {
+    "note": "Track 3A certifies separately step/state-supervised checkpoints (PrefixScanCell.pt 49/49, MontgomeryCSACell.pt 32/32 = 81/81); excluded from sum-bit-only recovery claim.",
+    "backends_recorded": [
+      "cpu_bf16",
+      "cpu_fp32",
+      "cuda_bf16",
+      "cuda_fp32"
+    ]
+  },
+  "part_3b_historical_audit": {
+    "K=2": {
+      "K": 2,
+      "restart_used": 0,
+      "W256_exact_reported": "0/256",
+      "W256_ripple_kill_reported": "0/64",
+      "reported_iso_KPG": false,
+      "reachable_states": [
+        0,
+        1
+      ],
+      "raw_assoc": "8/8",
+      "raw_has_two_sided_identity": false,
+      "raw_identities": [],
+      "init_state": 1,
+      "init_state_phi_if_in_R": null,
+      "encoder_consistent": false,
+      "homomorphism_on_R_verified": false,
+      "derived_phi": null,
+      "decoder_table_present_in_snapshot": false,
+      "margins_present_in_snapshot": false,
+      "full_certificate_verifiable_from_snapshot_alone": false,
+      "note": "K=2 cannot represent M_carry (encoder collides K and P into state 1)."
+    },
+    "K=3": {
+      "K": 3,
+      "restart_used": 2,
+      "W256_exact_reported": "256/256",
+      "W256_ripple_kill_reported": "64/64",
+      "reported_iso_KPG": true,
+      "reachable_states": [
+        0,
+        1,
+        2
+      ],
+      "raw_assoc": "27/27",
+      "raw_has_two_sided_identity": true,
+      "raw_identities": [
+        0
+      ],
+      "init_state": 1,
+      "init_state_phi_if_in_R": "K",
+      "encoder_consistent": true,
+      "homomorphism_on_R_verified": true,
+      "derived_phi": {
+        "0": "P",
+        "1": "K",
+        "2": "G"
+      },
+      "decoder_table_present_in_snapshot": false,
+      "margins_present_in_snapshot": false,
+      "full_certificate_verifiable_from_snapshot_alone": false,
+      "note": "Historical JSON omits decoder_table and logit margins, and used W256 restart selection; homomorphism on R holds for K=3,4,5, while K=5 raw reachable set {0,2,3,4} is a 4-state semigroup without two-sided identity (0*4=2!=4) whose quotient collapses to M_carry."
+    },
+    "K=4": {
+      "K": 4,
+      "restart_used": 0,
+      "W256_exact_reported": "256/256",
+      "W256_ripple_kill_reported": "64/64",
+      "reported_iso_KPG": true,
+      "reachable_states": [
+        0,
+        1,
+        2
+      ],
+      "raw_assoc": "27/27",
+      "raw_has_two_sided_identity": true,
+      "raw_identities": [
+        1
+      ],
+      "init_state": 1,
+      "init_state_phi_if_in_R": "P",
+      "encoder_consistent": true,
+      "homomorphism_on_R_verified": true,
+      "derived_phi": {
+        "0": "G",
+        "1": "P",
+        "2": "K"
+      },
+      "decoder_table_present_in_snapshot": false,
+      "margins_present_in_snapshot": false,
+      "full_certificate_verifiable_from_snapshot_alone": false,
+      "note": "Historical JSON omits decoder_table and logit margins, and used W256 restart selection; homomorphism on R holds for K=3,4,5, while K=5 raw reachable set {0,2,3,4} is a 4-state semigroup without two-sided identity (0*4=2!=4) whose quotient collapses to M_carry."
+    },
+    "K=5": {
+      "K": 5,
+      "restart_used": 0,
+      "W256_exact_reported": "256/256",
+      "W256_ripple_kill_reported": "64/64",
+      "reported_iso_KPG": true,
+      "reachable_states": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "raw_assoc": "64/64",
+      "raw_has_two_sided_identity": false,
+      "raw_identities": [],
+      "init_state": 0,
+      "init_state_phi_if_in_R": "P",
+      "encoder_consistent": true,
+      "homomorphism_on_R_verified": true,
+      "derived_phi": {
+        "0": "P",
+        "2": "G",
+        "3": "K",
+        "4": "G"
+      },
+      "decoder_table_present_in_snapshot": false,
+      "margins_present_in_snapshot": false,
+      "full_certificate_verifiable_from_snapshot_alone": false,
+      "note": "Historical JSON omits decoder_table and logit margins, and used W256 restart selection; homomorphism on R holds for K=3,4,5, while K=5 raw reachable set {0,2,3,4} is a 4-state semigroup without two-sided identity (0*4=2!=4) whose quotient collapses to M_carry."
+    }
+  }
+}

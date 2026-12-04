@@ -1,0 +1,48 @@
+{
+  "repo_id": "FloorIsAwake/recurrent-diffusion-arithmetic",
+  "repo_url": "https://huggingface.co/FloorIsAwake/recurrent-diffusion-arithmetic",
+  "private_verified_before_upload": true,
+  "private_verified_after_upload": true,
+  "pinned_revision": "f2c371f611a0eaa7bb7003ce8cae525609eb9817",
+  "num_models_uploaded": 18,
+  "model_ids": [
+    "stage12_full_looped_carry",
+    "stage12_clamped_step_emb",
+    "stage12_no_short_conv",
+    "stage12_non_looped",
+    "matched_no_short_conv_diffusion_t2t_seed2026",
+    "matched_no_short_conv_diffusion_t2t_seed2027",
+    "matched_no_short_conv_diffusion_t2t_seed2028",
+    "matched_no_short_conv_direct_sum_seed2026",
+    "matched_no_short_conv_direct_sum_seed2027",
+    "matched_no_short_conv_direct_sum_seed2028",
+    "matched_no_short_conv_mask_only_seed2026",
+    "matched_full_looped_carry_diffusion_t2t_seed2026",
+    "matched_full_looped_carry_diffusion_t2t_seed2027",
+    "matched_full_looped_carry_diffusion_t2t_seed2028",
+    "matched_full_looped_carry_direct_sum_seed2026",
+    "matched_full_looped_carry_direct_sum_seed2027",
+    "matched_full_looped_carry_direct_sum_seed2028",
+    "matched_full_looped_carry_mask_only_seed2026"
+  ],
+  "smoke_tests": {
+    "stage12_full_looped_carry": {
+      "downloaded_sha256_verified": true,
+      "param_digest_verified": true,
+      "zero_leakage_verified": true,
+      "w32_add_mod_exact": true
+    },
+    "matched_full_looped_carry_direct_sum_seed2026": {
+      "downloaded_sha256_verified": true,
+      "param_digest_verified": true,
+      "zero_leakage_verified": true,
+      "w32_add_mod_exact": true
+    },
+    "matched_no_short_conv_direct_sum_seed2026": {
+      "downloaded_sha256_verified": true,
+      "param_digest_verified": true,
+      "zero_leakage_verified": true,
+      "w32_add_mod_exact": true
+    }
+  }
+}

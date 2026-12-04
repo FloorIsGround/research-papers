@@ -1,0 +1,102 @@
+{
+  "schema_version": "carry-monoid-cert-v1",
+  "K": 5,
+  "device": "cuda",
+  "dtype": "torch.float32",
+  "argmax_tie_rule": "first_index_deterministic_with_strict_positive_margin_audit",
+  "decoder_threshold_rule": "logit > 0",
+  "encoder_table": [
+    4,
+    1,
+    1,
+    3
+  ],
+  "init_state": 1,
+  "compose_table": [
+    [
+      4,
+      4,
+      4,
+      0,
+      4
+    ],
+    [
+      4,
+      1,
+      2,
+      2,
+      4
+    ],
+    [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      4,
+      4,
+      0,
+      0,
+      4
+    ]
+  ],
+  "decoder_table": [
+    [
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      0
+    ]
+  ],
+  "margins": {
+    "encoder_min_margin": 1.642689,
+    "compose_reachable_min_margin": 0.128816,
+    "compose_all_min_margin": 0.128816,
+    "decoder_reachable_min_margin": 6.741918,
+    "init_state_min_margin": 1.888861,
+    "decoder_init_min_margin": 8.15763,
+    "global_relevant_min_margin": 0.128816
+  },
+  "model_state_sha256": "921edf19c7e067b3e96e2efba66869851316f0a88878f4470216cc1fc65eec15",
+  "claimed_phi": {
+    "0": "K",
+    "1": "P",
+    "2": "G",
+    "3": "G",
+    "4": "K"
+  },
+  "certificate_sha256": "e302f57f1d45eda7b1a74ff12ee404eaea5f040564fc96cb8103e6484e4bc87e"
+}

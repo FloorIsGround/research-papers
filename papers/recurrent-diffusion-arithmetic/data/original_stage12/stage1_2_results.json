@@ -1,0 +1,2434 @@
+{
+  "arms": {
+    "Full_LoopedCarry": {
+      "train_info": {
+        "arm_name": "Full_LoopedCarry",
+        "params": 3649664,
+        "leakage_max_delta": 0.0,
+        "best_step": 5500,
+        "best_val_score": 1.0,
+        "train_seconds": 81.6,
+        "history": [
+          {
+            "step": 500,
+            "loss": 0.01278,
+            "grad_norm": 0.468,
+            "val12_exact": 0.9766,
+            "val16_exact": 0.9668,
+            "elapsed_s": 7.7
+          },
+          {
+            "step": 1000,
+            "loss": 0.00087,
+            "grad_norm": 0.119,
+            "val12_exact": 0.9961,
+            "val16_exact": 0.9883,
+            "elapsed_s": 15.0
+          },
+          {
+            "step": 1500,
+            "loss": 0.00032,
+            "grad_norm": 0.026,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 22.6
+          },
+          {
+            "step": 2000,
+            "loss": 0.00023,
+            "grad_norm": 0.016,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 30.1
+          },
+          {
+            "step": 2500,
+            "loss": 0.00026,
+            "grad_norm": 0.023,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 37.3
+          },
+          {
+            "step": 3000,
+            "loss": 2e-05,
+            "grad_norm": 0.02,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 44.6
+          },
+          {
+            "step": 3500,
+            "loss": 2e-05,
+            "grad_norm": 0.003,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 52.1
+          },
+          {
+            "step": 4000,
+            "loss": 0.0,
+            "grad_norm": 0.0,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 59.3
+          },
+          {
+            "step": 4500,
+            "loss": 0.0,
+            "grad_norm": 0.0,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 66.5
+          },
+          {
+            "step": 5000,
+            "loss": 0.0,
+            "grad_norm": 0.0,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 74.2
+          },
+          {
+            "step": 5500,
+            "loss": 0.0,
+            "grad_norm": 0.0,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 81.6
+          }
+        ]
+      },
+      "sealed_test": {
+        "10": {
+          "K=2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "12": {
+          "K=2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "14": {
+          "K=2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "16": {
+          "K=2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 0.998046875,
+            "bit_acc": 0.9998779296875,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 0.9938650306748467,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 0.998046875,
+            "bit_acc": 0.9998779296875,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 0.9938650306748467,
+            "n": 512
+          }
+        },
+        "18": {
+          "K=2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "20": {
+          "K=2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "24": {
+          "K=2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "32": {
+          "K=2": {
+            "exact_acc": 0.998046875,
+            "bit_acc": 0.99993896484375,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 0.9945652173913043,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 0.998046875,
+            "bit_acc": 0.99993896484375,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 0.9945652173913043,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 0.998046875,
+            "bit_acc": 0.99993896484375,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 0.9945652173913043,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 0.994140625,
+            "bit_acc": 0.99981689453125,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 0.9891304347826086,
+            "dbl_add_mod_exact": 0.9942528735632183,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 0.994140625,
+            "bit_acc": 0.99981689453125,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 0.9891304347826086,
+            "dbl_add_mod_exact": 0.9942528735632183,
+            "n": 512
+          }
+        },
+        "48": {
+          "K=2": {
+            "exact_acc": 0.9765625,
+            "bit_acc": 0.999267578125,
+            "add_mod_exact": 0.9939393939393939,
+            "sub_mod_exact": 0.9565217391304348,
+            "dbl_add_mod_exact": 0.9815950920245399,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 0.98046875,
+            "bit_acc": 0.9993489583333334,
+            "add_mod_exact": 0.9939393939393939,
+            "sub_mod_exact": 0.967391304347826,
+            "dbl_add_mod_exact": 0.9815950920245399,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 0.982421875,
+            "bit_acc": 0.9993489583333334,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 0.9619565217391305,
+            "dbl_add_mod_exact": 0.9877300613496932,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 0.984375,
+            "bit_acc": 0.9993082682291666,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 0.9565217391304348,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 0.98046875,
+            "bit_acc": 0.9993082682291666,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 0.9456521739130435,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 0.9765625,
+            "bit_acc": 0.9991861979166666,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 0.9347826086956522,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 0.96875,
+            "bit_acc": 0.9987386067708334,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 0.9184782608695652,
+            "dbl_add_mod_exact": 0.9938650306748467,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 0.962890625,
+            "bit_acc": 0.9984537760416666,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 0.9130434782608695,
+            "dbl_add_mod_exact": 0.9815950920245399,
+            "n": 512
+          }
+        }
+      }
+    },
+    "Ablation_NoShortConv": {
+      "train_info": {
+        "arm_name": "Ablation_NoShortConv",
+        "params": 3841856,
+        "leakage_max_delta": 0.0,
+        "best_step": 5500,
+        "best_val_score": 1.0,
+        "train_seconds": 97.1,
+        "history": [
+          {
+            "step": 500,
+            "loss": 0.08851,
+            "grad_norm": 1.626,
+            "val12_exact": 0.7891,
+            "val16_exact": 0.7422,
+            "elapsed_s": 8.7
+          },
+          {
+            "step": 1000,
+            "loss": 0.00229,
+            "grad_norm": 0.418,
+            "val12_exact": 0.9805,
+            "val16_exact": 0.9395,
+            "elapsed_s": 17.4
+          },
+          {
+            "step": 1500,
+            "loss": 0.00604,
+            "grad_norm": 0.286,
+            "val12_exact": 1.0,
+            "val16_exact": 0.9922,
+            "elapsed_s": 26.3
+          },
+          {
+            "step": 2000,
+            "loss": 0.0021,
+            "grad_norm": 0.13,
+            "val12_exact": 0.9922,
+            "val16_exact": 0.9922,
+            "elapsed_s": 34.9
+          },
+          {
+            "step": 2500,
+            "loss": 0.00067,
+            "grad_norm": 0.032,
+            "val12_exact": 0.9961,
+            "val16_exact": 1.0,
+            "elapsed_s": 43.6
+          },
+          {
+            "step": 3000,
+            "loss": 0.00295,
+            "grad_norm": 0.429,
+            "val12_exact": 0.9922,
+            "val16_exact": 0.9746,
+            "elapsed_s": 52.6
+          },
+          {
+            "step": 3500,
+            "loss": 0.00232,
+            "grad_norm": 0.765,
+            "val12_exact": 0.9961,
+            "val16_exact": 0.9961,
+            "elapsed_s": 61.4
+          },
+          {
+            "step": 4000,
+            "loss": 0.0,
+            "grad_norm": 0.0,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 70.3
+          },
+          {
+            "step": 4500,
+            "loss": 0.0,
+            "grad_norm": 0.0,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 79.4
+          },
+          {
+            "step": 5000,
+            "loss": 0.0,
+            "grad_norm": 0.0,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 88.5
+          },
+          {
+            "step": 5500,
+            "loss": 0.0,
+            "grad_norm": 0.0,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 97.1
+          }
+        ]
+      },
+      "sealed_test": {
+        "10": {
+          "K=2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "12": {
+          "K=2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "14": {
+          "K=2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "16": {
+          "K=2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "18": {
+          "K=2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "20": {
+          "K=2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "24": {
+          "K=2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 0.998046875,
+            "bit_acc": 0.9999186197916666,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 0.9945054945054945,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 0.998046875,
+            "bit_acc": 0.9999186197916666,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 0.9945054945054945,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "32": {
+          "K=2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 0.998046875,
+            "bit_acc": 0.99993896484375,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 0.9945652173913043,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "48": {
+          "K=2": {
+            "exact_acc": 0.92578125,
+            "bit_acc": 0.9876302083333334,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 0.8097826086956522,
+            "dbl_add_mod_exact": 0.9815950920245399,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 0.9375,
+            "bit_acc": 0.9897867838541666,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 0.8260869565217391,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 0.94140625,
+            "bit_acc": 0.9909261067708334,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 0.8369565217391305,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 0.94140625,
+            "bit_acc": 0.9915364583333334,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 0.8369565217391305,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 0.943359375,
+            "bit_acc": 0.9923502604166666,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 0.842391304347826,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 0.943359375,
+            "bit_acc": 0.9922688802083334,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 0.842391304347826,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 0.94140625,
+            "bit_acc": 0.992431640625,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 0.8369565217391305,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 0.94140625,
+            "bit_acc": 0.9919840494791666,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 0.8369565217391305,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        }
+      }
+    },
+    "Ablation_ClampedStepEmb": {
+      "train_info": {
+        "arm_name": "Ablation_ClampedStepEmb",
+        "params": 3650688,
+        "leakage_max_delta": 0.0,
+        "best_step": 5500,
+        "best_val_score": 1.0,
+        "train_seconds": 82.1,
+        "history": [
+          {
+            "step": 500,
+            "loss": 0.0069,
+            "grad_norm": 0.201,
+            "val12_exact": 0.9766,
+            "val16_exact": 0.9707,
+            "elapsed_s": 7.1
+          },
+          {
+            "step": 1000,
+            "loss": 0.00031,
+            "grad_norm": 0.019,
+            "val12_exact": 0.9922,
+            "val16_exact": 0.9941,
+            "elapsed_s": 14.4
+          },
+          {
+            "step": 1500,
+            "loss": 0.00178,
+            "grad_norm": 0.054,
+            "val12_exact": 0.9961,
+            "val16_exact": 0.998,
+            "elapsed_s": 22.0
+          },
+          {
+            "step": 2000,
+            "loss": 0.00025,
+            "grad_norm": 0.015,
+            "val12_exact": 1.0,
+            "val16_exact": 0.998,
+            "elapsed_s": 29.5
+          },
+          {
+            "step": 2500,
+            "loss": 0.00013,
+            "grad_norm": 0.02,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 36.8
+          },
+          {
+            "step": 3000,
+            "loss": 0.0001,
+            "grad_norm": 0.02,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 44.4
+          },
+          {
+            "step": 3500,
+            "loss": 2e-05,
+            "grad_norm": 0.001,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 51.9
+          },
+          {
+            "step": 4000,
+            "loss": 0.0,
+            "grad_norm": 0.0,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 59.3
+          },
+          {
+            "step": 4500,
+            "loss": 0.0,
+            "grad_norm": 0.0,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 66.7
+          },
+          {
+            "step": 5000,
+            "loss": 0.0,
+            "grad_norm": 0.0,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 74.4
+          },
+          {
+            "step": 5500,
+            "loss": 0.0,
+            "grad_norm": 0.0,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 82.1
+          }
+        ]
+      },
+      "sealed_test": {
+        "10": {
+          "K=2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "12": {
+          "K=2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "14": {
+          "K=2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "16": {
+          "K=2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "18": {
+          "K=2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "20": {
+          "K=2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "24": {
+          "K=2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "32": {
+          "K=2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 0.998046875,
+            "bit_acc": 0.99993896484375,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 0.9942528735632183,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 0.998046875,
+            "bit_acc": 0.99993896484375,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 0.9942528735632183,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 0.998046875,
+            "bit_acc": 0.99993896484375,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 0.9942528735632183,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 0.998046875,
+            "bit_acc": 0.99993896484375,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 0.9942528735632183,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 0.998046875,
+            "bit_acc": 0.99993896484375,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 0.9942528735632183,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 0.998046875,
+            "bit_acc": 0.99993896484375,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 0.9942528735632183,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 0.998046875,
+            "bit_acc": 0.99993896484375,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 0.9942528735632183,
+            "n": 512
+          }
+        },
+        "48": {
+          "K=2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4": {
+            "exact_acc": 0.998046875,
+            "bit_acc": 0.9999593098958334,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 0.9938650306748467,
+            "n": 512
+          },
+          "K=6": {
+            "exact_acc": 0.99609375,
+            "bit_acc": 0.9999186197916666,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 0.9877300613496932,
+            "n": 512
+          },
+          "K=8": {
+            "exact_acc": 0.99609375,
+            "bit_acc": 0.9999186197916666,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 0.9877300613496932,
+            "n": 512
+          },
+          "K=12": {
+            "exact_acc": 0.99609375,
+            "bit_acc": 0.9999186197916666,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 0.9877300613496932,
+            "n": 512
+          },
+          "K=16": {
+            "exact_acc": 0.99609375,
+            "bit_acc": 0.9999186197916666,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 0.9877300613496932,
+            "n": 512
+          },
+          "K=24": {
+            "exact_acc": 0.9921875,
+            "bit_acc": 0.9998372395833334,
+            "add_mod_exact": 0.9939393939393939,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 0.9815950920245399,
+            "n": 512
+          },
+          "K=24_T2T2": {
+            "exact_acc": 0.99609375,
+            "bit_acc": 0.9999186197916666,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 0.9877300613496932,
+            "n": 512
+          }
+        }
+      }
+    },
+    "Ablation_NonLooped": {
+      "train_info": {
+        "arm_name": "Ablation_NonLooped",
+        "params": 7982912,
+        "leakage_max_delta": 0.0,
+        "best_step": 5500,
+        "best_val_score": 1.0,
+        "train_seconds": 85.2,
+        "history": [
+          {
+            "step": 500,
+            "loss": 0.01673,
+            "grad_norm": 1.543,
+            "val12_exact": 0.9883,
+            "val16_exact": 0.9688,
+            "elapsed_s": 8.0
+          },
+          {
+            "step": 1000,
+            "loss": 0.00073,
+            "grad_norm": 0.071,
+            "val12_exact": 0.9961,
+            "val16_exact": 0.9961,
+            "elapsed_s": 15.8
+          },
+          {
+            "step": 1500,
+            "loss": 0.00388,
+            "grad_norm": 0.072,
+            "val12_exact": 0.9961,
+            "val16_exact": 0.9941,
+            "elapsed_s": 23.6
+          },
+          {
+            "step": 2000,
+            "loss": 0.00138,
+            "grad_norm": 0.254,
+            "val12_exact": 1.0,
+            "val16_exact": 0.998,
+            "elapsed_s": 31.2
+          },
+          {
+            "step": 2500,
+            "loss": 2e-05,
+            "grad_norm": 0.0,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 39.0
+          },
+          {
+            "step": 3000,
+            "loss": 0.00015,
+            "grad_norm": 0.011,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 46.7
+          },
+          {
+            "step": 3500,
+            "loss": 1e-05,
+            "grad_norm": 0.001,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 54.4
+          },
+          {
+            "step": 4000,
+            "loss": 0.00074,
+            "grad_norm": 0.044,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 62.0
+          },
+          {
+            "step": 4500,
+            "loss": 0.0,
+            "grad_norm": 0.0,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 69.7
+          },
+          {
+            "step": 5000,
+            "loss": 0.0,
+            "grad_norm": 0.0,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 77.4
+          },
+          {
+            "step": 5500,
+            "loss": 0.0,
+            "grad_norm": 0.0,
+            "val12_exact": 1.0,
+            "val16_exact": 1.0,
+            "elapsed_s": 85.2
+          }
+        ]
+      },
+      "sealed_test": {
+        "10": {
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "12": {
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "14": {
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "16": {
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "18": {
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "20": {
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "24": {
+          "K=4": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          },
+          "K=4_T2T2": {
+            "exact_acc": 1.0,
+            "bit_acc": 1.0,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 1.0,
+            "n": 512
+          }
+        },
+        "32": {
+          "K=4": {
+            "exact_acc": 0.998046875,
+            "bit_acc": 0.99993896484375,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 0.9942528735632183,
+            "n": 512
+          },
+          "K=4_T2T2": {
+            "exact_acc": 0.998046875,
+            "bit_acc": 0.99993896484375,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 0.9942528735632183,
+            "n": 512
+          }
+        },
+        "48": {
+          "K=4": {
+            "exact_acc": 0.99609375,
+            "bit_acc": 0.9998779296875,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 0.9877300613496932,
+            "n": 512
+          },
+          "K=4_T2T2": {
+            "exact_acc": 0.99609375,
+            "bit_acc": 0.9998779296875,
+            "add_mod_exact": 1.0,
+            "sub_mod_exact": 1.0,
+            "dbl_add_mod_exact": 0.9877300613496932,
+            "n": 512
+          }
+        }
+      }
+    }
+  },
+  "stage2_loop_scaling": {},
+  "composed_neural_ec": {
+    "12": {
+      "bit_width": 12,
+      "num_loops": 6,
+      "zero_shot_unseen_width": false,
+      "jac_dbl_exact": 1.0,
+      "jac_add_exact": 1.0,
+      "ec_scalar_mul_exact": 1.0,
+      "trials": 32,
+      "total_neural_alu_ops": 38656
+    },
+    "16": {
+      "bit_width": 16,
+      "num_loops": 8,
+      "zero_shot_unseen_width": false,
+      "jac_dbl_exact": 1.0,
+      "jac_add_exact": 0.96875,
+      "ec_scalar_mul_exact": 1.0,
+      "trials": 32,
+      "total_neural_alu_ops": 50432
+    },
+    "20": {
+      "bit_width": 20,
+      "num_loops": 12,
+      "zero_shot_unseen_width": true,
+      "jac_dbl_exact": 0.96875,
+      "jac_add_exact": 0.9375,
+      "ec_scalar_mul_exact": 0.8125,
+      "trials": 32,
+      "total_neural_alu_ops": 62208
+    },
+    "24": {
+      "bit_width": 24,
+      "num_loops": 16,
+      "zero_shot_unseen_width": true,
+      "jac_dbl_exact": 0.96875,
+      "jac_add_exact": 0.9375,
+      "ec_scalar_mul_exact": 0.96875,
+      "trials": 32,
+      "total_neural_alu_ops": 73984
+    },
+    "32": {
+      "bit_width": 32,
+      "num_loops": 24,
+      "zero_shot_unseen_width": true,
+      "jac_dbl_exact": 0.59375,
+      "jac_add_exact": 0.375,
+      "ec_scalar_mul_exact": 0.125,
+      "trials": 32,
+      "total_neural_alu_ops": 97536
+    }
+  },
+  "direct_mul_boundary": {
+    "train_seconds": 51.0,
+    "widths": {
+      "8": {
+        "exact_acc": 0.01171875,
+        "bit_acc": 0.56103515625,
+        "zero_shot_unseen_width": false
+      },
+      "10": {
+        "exact_acc": 0.001953125,
+        "bit_acc": 0.5345703363418579,
+        "zero_shot_unseen_width": false
+      },
+      "12": {
+        "exact_acc": 0.0,
+        "bit_acc": 0.5315755605697632,
+        "zero_shot_unseen_width": false
+      },
+      "14": {
+        "exact_acc": 0.0,
+        "bit_acc": 0.5569196939468384,
+        "zero_shot_unseen_width": true
+      }
+    }
+  }
+}

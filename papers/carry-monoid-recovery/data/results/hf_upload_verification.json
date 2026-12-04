@@ -1,0 +1,55 @@
+{
+  "repo_id": "FloorIsAwake/carry-monoid-recovery",
+  "repo_url": "https://huggingface.co/FloorIsAwake/carry-monoid-recovery",
+  "verified_private_pre_upload": true,
+  "verified_private_post_upload": true,
+  "pre_upload_check_utc": "2026-12-04T02:25:38Z",
+  "pinned_revision_sha": "568aa3d710630f33720d5baacfcfd9187f21ac28",
+  "commit_url": "https://huggingface.co/FloorIsAwake/carry-monoid-recovery/commit/568aa3d710630f33720d5baacfcfd9187f21ac28",
+  "uploaded_checkpoints": [
+    "k3_seed45002_certified",
+    "k4_seed46000_certified",
+    "k5_seed47001_certified",
+    "k4_seed46002_certified_redundant_reach",
+    "k5_seed47004_certified_redundant_reach",
+    "k2_seed44000_negative_control"
+  ],
+  "smoke_tests": [
+    {
+      "run_id": "k3_seed45002_certified",
+      "role": "certified_primary",
+      "returncode": 0,
+      "stdout": "Checkpoint: k3_seed45002_certified (K=3, seed=45002)\nCertificate passed: True | status=certified_pass | phi={'0': 'P', '1': 'K', '2': 'G'}\n256-bit smoke tests exact (neural & symbolic == a+b): 4/4"
+    },
+    {
+      "run_id": "k4_seed46000_certified",
+      "role": "certified_primary",
+      "returncode": 0,
+      "stdout": "Checkpoint: k4_seed46000_certified (K=4, seed=46000)\nCertificate passed: True | status=certified_pass | phi={'0': 'G', '2': 'K', '3': 'P'}\n256-bit smoke tests exact (neural & symbolic == a+b): 4/4"
+    },
+    {
+      "run_id": "k5_seed47001_certified",
+      "role": "certified_primary",
+      "returncode": 0,
+      "stdout": "Checkpoint: k5_seed47001_certified (K=5, seed=47001)\nCertificate passed: True | status=certified_pass | phi={'0': 'K', '1': 'P', '2': 'G', '3': 'G', '4': 'K'}\n256-bit smoke tests exact (neural & symbolic == a+b): 4/4"
+    },
+    {
+      "run_id": "k4_seed46002_certified_redundant_reach",
+      "role": "certified_redundant_quotient",
+      "returncode": 0,
+      "stdout": "Checkpoint: k4_seed46002_certified_redundant_reach (K=4, seed=46002)\nCertificate passed: True | status=certified_pass | phi={'0': 'G', '1': 'K', '2': 'P', '3': 'P'}\n256-bit smoke tests exact (neural & symbolic == a+b): 4/4"
+    },
+    {
+      "run_id": "k5_seed47004_certified_redundant_reach",
+      "role": "certified_redundant_quotient",
+      "returncode": 0,
+      "stdout": "Checkpoint: k5_seed47004_certified_redundant_reach (K=5, seed=47004)\nCertificate passed: True | status=certified_pass | phi={'0': 'K', '1': 'G', '2': 'P', '3': 'K', '4': 'G'}\n256-bit smoke tests exact (neural & symbolic == a+b): 4/4"
+    },
+    {
+      "run_id": "k2_seed44000_negative_control",
+      "role": "negative_control_k2_impossibility",
+      "returncode": 0,
+      "stdout": "Checkpoint: k2_seed44000_negative_control (K=2, seed=44000)\nCertificate passed: False | status=encoder_collision | phi=None\n256-bit smoke tests exact (neural & symbolic == a+b): 0/4"
+    }
+  ]
+}

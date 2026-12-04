@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this paper or verification code, please cite it as below."
+title: "Exact Fiber Classification for Zero-Sum Rational Triples on j=0 Elliptic Curves under the x and x^3 Projections"
+type: article
+authors:
+  - family-names: "H."
+    given-names: Jace
+date-released: "2026-12-03"
+keywords:
+  - elliptic curves over finite fields
+  - j-invariant zero
+  - Eisenstein integers
+  - zero-sum triples
+  - orbit projections
+  - fiber multiplicity histogram

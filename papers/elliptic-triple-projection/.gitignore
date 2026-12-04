@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+paper/*.tex
+paper/*.bib
+paper/*.bbl
+paper/*.aux
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/*.synctex.gz

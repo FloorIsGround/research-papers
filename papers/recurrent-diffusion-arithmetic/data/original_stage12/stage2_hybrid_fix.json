@@ -1,0 +1,266 @@
+{
+  "params": 3778816,
+  "train_seconds": 87.1,
+  "random_widths": {
+    "16": {
+      "K=4": {
+        "exact_acc": 1.0,
+        "bit_acc": 1.0
+      },
+      "K=8": {
+        "exact_acc": 1.0,
+        "bit_acc": 1.0
+      },
+      "K=12": {
+        "exact_acc": 1.0,
+        "bit_acc": 1.0
+      },
+      "K=16": {
+        "exact_acc": 1.0,
+        "bit_acc": 1.0
+      },
+      "K=24": {
+        "exact_acc": 1.0,
+        "bit_acc": 1.0
+      }
+    },
+    "32": {
+      "K=4": {
+        "exact_acc": 0.9375,
+        "bit_acc": 0.9978
+      },
+      "K=8": {
+        "exact_acc": 0.957,
+        "bit_acc": 0.9984
+      },
+      "K=12": {
+        "exact_acc": 0.957,
+        "bit_acc": 0.9983
+      },
+      "K=16": {
+        "exact_acc": 0.957,
+        "bit_acc": 0.9983
+      },
+      "K=24": {
+        "exact_acc": 0.957,
+        "bit_acc": 0.9983
+      }
+    },
+    "48": {
+      "K=4": {
+        "exact_acc": 0.5859,
+        "bit_acc": 0.9693
+      },
+      "K=8": {
+        "exact_acc": 0.6406,
+        "bit_acc": 0.9759
+      },
+      "K=12": {
+        "exact_acc": 0.6523,
+        "bit_acc": 0.9778
+      },
+      "K=16": {
+        "exact_acc": 0.668,
+        "bit_acc": 0.9788
+      },
+      "K=24": {
+        "exact_acc": 0.6914,
+        "bit_acc": 0.981
+      }
+    },
+    "64": {
+      "K=4": {
+        "exact_acc": 0.5156,
+        "bit_acc": 0.9524
+      },
+      "K=8": {
+        "exact_acc": 0.5391,
+        "bit_acc": 0.958
+      },
+      "K=12": {
+        "exact_acc": 0.5391,
+        "bit_acc": 0.96
+      },
+      "K=16": {
+        "exact_acc": 0.5469,
+        "bit_acc": 0.9617
+      },
+      "K=24": {
+        "exact_acc": 0.5508,
+        "bit_acc": 0.962
+      }
+    },
+    "128": {
+      "K=4": {
+        "exact_acc": 0.4414,
+        "bit_acc": 0.8734
+      },
+      "K=8": {
+        "exact_acc": 0.4414,
+        "bit_acc": 0.8733
+      },
+      "K=12": {
+        "exact_acc": 0.4414,
+        "bit_acc": 0.8725
+      },
+      "K=16": {
+        "exact_acc": 0.4414,
+        "bit_acc": 0.8712
+      },
+      "K=24": {
+        "exact_acc": 0.4414,
+        "bit_acc": 0.8704
+      }
+    },
+    "256": {
+      "K=4": {
+        "exact_acc": 0.4023,
+        "bit_acc": 0.9862
+      },
+      "K=8": {
+        "exact_acc": 0.4102,
+        "bit_acc": 0.9861
+      },
+      "K=12": {
+        "exact_acc": 0.4141,
+        "bit_acc": 0.9858
+      },
+      "K=16": {
+        "exact_acc": 0.4102,
+        "bit_acc": 0.9857
+      },
+      "K=24": {
+        "exact_acc": 0.4219,
+        "bit_acc": 0.9852
+      }
+    }
+  },
+  "adversarial_carries": {
+    "w32_L24": {
+      "K=2": {
+        "exact_acc": 0.8789,
+        "bit_acc": 0.9929
+      },
+      "K=4": {
+        "exact_acc": 0.9805,
+        "bit_acc": 0.9993
+      },
+      "K=8": {
+        "exact_acc": 0.9961,
+        "bit_acc": 0.9999
+      },
+      "K=12": {
+        "exact_acc": 1.0,
+        "bit_acc": 1.0
+      },
+      "K=16": {
+        "exact_acc": 1.0,
+        "bit_acc": 1.0
+      },
+      "K=24": {
+        "exact_acc": 1.0,
+        "bit_acc": 1.0
+      }
+    },
+    "w48_L36": {
+      "K=2": {
+        "exact_acc": 0.5352,
+        "bit_acc": 0.8668
+      },
+      "K=4": {
+        "exact_acc": 0.5352,
+        "bit_acc": 0.9034
+      },
+      "K=8": {
+        "exact_acc": 0.5352,
+        "bit_acc": 0.9378
+      },
+      "K=12": {
+        "exact_acc": 0.5352,
+        "bit_acc": 0.9522
+      },
+      "K=16": {
+        "exact_acc": 0.5352,
+        "bit_acc": 0.956
+      },
+      "K=24": {
+        "exact_acc": 0.5352,
+        "bit_acc": 0.957
+      }
+    },
+    "w64_L48": {
+      "K=2": {
+        "exact_acc": 0.4844,
+        "bit_acc": 0.74
+      },
+      "K=4": {
+        "exact_acc": 0.4844,
+        "bit_acc": 0.7575
+      },
+      "K=8": {
+        "exact_acc": 0.4844,
+        "bit_acc": 0.7781
+      },
+      "K=12": {
+        "exact_acc": 0.4844,
+        "bit_acc": 0.786
+      },
+      "K=16": {
+        "exact_acc": 0.4844,
+        "bit_acc": 0.7904
+      },
+      "K=24": {
+        "exact_acc": 0.4844,
+        "bit_acc": 0.8005
+      }
+    },
+    "w128_L96": {
+      "K=2": {
+        "exact_acc": 0.4805,
+        "bit_acc": 0.7801
+      },
+      "K=4": {
+        "exact_acc": 0.4805,
+        "bit_acc": 0.7918
+      },
+      "K=8": {
+        "exact_acc": 0.4805,
+        "bit_acc": 0.7924
+      },
+      "K=12": {
+        "exact_acc": 0.4805,
+        "bit_acc": 0.7925
+      },
+      "K=16": {
+        "exact_acc": 0.4805,
+        "bit_acc": 0.7924
+      },
+      "K=24": {
+        "exact_acc": 0.4805,
+        "bit_acc": 0.7924
+      }
+    }
+  },
+  "neural_ec": {
+    "32": {
+      "bit_width": 32,
+      "num_loops": 8,
+      "zero_shot_unseen_width": true,
+      "jac_dbl_exact": 0.0,
+      "jac_add_exact": 0.0,
+      "ec_scalar_mul_exact": 0.0,
+      "trials": 32,
+      "total_neural_alu_ops": 97536
+    },
+    "48": {
+      "bit_width": 48,
+      "num_loops": 12,
+      "zero_shot_unseen_width": true,
+      "jac_dbl_exact": 0.0,
+      "jac_add_exact": 0.0,
+      "ec_scalar_mul_exact": 0.0,
+      "trials": 32,
+      "total_neural_alu_ops": 144640
+    }
+  }
+}

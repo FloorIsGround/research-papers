@@ -1,0 +1,54 @@
+{
+  "model_type": "small_jump_diffusion_subset_generator",
+  "primary_checkpoint": "small_jump_diffusion_m512_j48_repro.safetensors",
+  "variants": {
+    "faithful_2fft_repro": {
+      "filename": "small_jump_diffusion_m512_j48_repro.safetensors",
+      "sha256": "1eeac8c5dedc26284c6db2d95b60797c7d575a82c64706f513476e90f41faada",
+      "M": 512,
+      "J": 48,
+      "channels": 48,
+      "num_res_blocks": 3,
+      "kernel_size": 5,
+      "fft_mode": "both",
+      "in_channels": 6,
+      "num_parameters": 70945,
+      "default_sampling_steps": 16,
+      "default_sampling_temp": 0.6,
+      "training_seed": 202612,
+      "teacher_dataset": "120 SA-1200 subsets (seeds 1000..1119), w_overshoot=120.0, w_mean=80.0",
+      "train_steps": 400,
+      "batch_size": 32,
+      "optimizer": "AdamW(lr=3e-3, weight_decay=1e-4)",
+      "note": "Exact architectural reproduction of source SmallJumpDiffusion; sum_p and diff_p FFT channels are algebraically identical."
+    },
+    "deduplicated_1fft": {
+      "filename": "small_jump_diffusion_m512_j48_1fft.safetensors",
+      "sha256": "2e990596eac87240a767d0efd1af80dd8e84f842d49915b5d171cb95e9af0bf7",
+      "M": 512,
+      "J": 48,
+      "channels": 48,
+      "num_res_blocks": 3,
+      "kernel_size": 5,
+      "fft_mode": "single",
+      "in_channels": 5,
+      "num_parameters": 70705,
+      "default_sampling_steps": 16,
+      "default_sampling_temp": 0.6,
+      "training_seed": 202612,
+      "teacher_dataset": "120 SA-1200 subsets (seeds 1000..1119), w_overshoot=120.0, w_mean=80.0",
+      "train_steps": 400,
+      "batch_size": 32,
+      "optimizer": "AdamW(lr=3e-3, weight_decay=1e-4)",
+      "note": "Clean ablation removing the algebraically duplicate diff_p FFT input channel."
+    }
+  },
+  "objective": {
+    "domain": "{1, ..., M}",
+    "cardinality": 48,
+    "M": 512,
+    "collision_term": "total_4cyc = sum_4cyc + diff_4cyc = 3*Q4_unordered + 2*T3_ap (aperiodic over Z)",
+    "overshoot_ratio": "E[X^2] / (E[X])^2",
+    "composite_energy": "total_4cyc + 120.0*(overshoot_ratio - 1.0) + 80.0*(mean(X)/M - 0.5)^2"
+  }
+}

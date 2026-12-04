@@ -1,0 +1,88 @@
+{
+  "source_snapshot": "baseline-stage12-snapshot",
+  "source_git_head": "54ae69f6597e47c746beab677618de7b84293531",
+  "source_snapshot_uncommitted": true,
+  "access_mode": "read-only",
+  "files": {
+    "RESULTS.md": {
+      "bytes": 86287,
+      "sha256": "115b3bb98edf4dcaef1b3c6dd5dcf3d78a82510b983999c13829202cd952ee65"
+    },
+    "pyproject.toml": {
+      "bytes": 594,
+      "sha256": "46e519023c4ab6a33be642f013d84229fc8a8917e3b5bbf1cbf83d6cd83c562d"
+    },
+    "src/ec_looped_diffusion/model.py": {
+      "bytes": 24889,
+      "sha256": "22d8a75f68199c6445c30b2facadda8a2289a7a8fe37e544567932156bf7ab6b"
+    },
+    "src/ec_looped_diffusion/curves.py": {
+      "bytes": 15405,
+      "sha256": "771ceaf85053aa3e0becc7ca4cbfa5e4fb96fe85b82b6527aa6c4179643d0352"
+    },
+    "src/ec_looped_diffusion/stage1_2_arith.py": {
+      "bytes": 31481,
+      "sha256": "eb7494ac46b16a8a6096b22bc1e9be757b7e9bc3a9f370d3a021413759e8da2b"
+    },
+    "src/ec_looped_diffusion/stage2_extreme_stress.py": {
+      "bytes": 7725,
+      "sha256": "7484d5e183ec59bfb11e9e63f149b14ccaddde105f06f5cb3d0fff95f2b13f6f"
+    },
+    "src/ec_looped_diffusion/stage2_hybrid_fix.py": {
+      "bytes": 10528,
+      "sha256": "85ff6f032811f32e9b58193462388139119e6a98f71ca7484596c0a3071e6081"
+    },
+    "src/ec_looped_diffusion/stage2_logscale_ablation.py": {
+      "bytes": 8933,
+      "sha256": "afe8be06d41717fd82d7e7a9c08b9dc531f04a4c1b15acb9e5e8836173d8ac03"
+    },
+    "tests/test_math_and_isolation.py": {
+      "bytes": 8656,
+      "sha256": "702c0c5371111fc9b3740c29102476068a514d3c220c396b9cc22fbbb3b4e117"
+    },
+    "runs/stage1_2/stage1_2_results.json": {
+      "bytes": 66025,
+      "sha256": "ed3ae6cc919439e39ecc037cefe6cb8d35a74d59d90cfdcc47db97c7b0f8b943"
+    },
+    "runs/stage1_2/stage2_extreme_stress.json": {
+      "bytes": 10198,
+      "sha256": "ef900a237c8615eec88d2c74d7b8eb315520820b5b44176e3ca2e5d80307a514"
+    },
+    "runs/stage1_2/stage2_hybrid_fix.json": {
+      "bytes": 5059,
+      "sha256": "0a91c7c5f5d662fe0b700e4cdcb9b8db47aa93ae0c50cd360447e63fc78ccb36"
+    },
+    "runs/stage1_2/stage2_logscale_results.json": {
+      "bytes": 56450,
+      "sha256": "266e593f1b76ede1c38eef2a9788e9807f086e05b82ddc89798d29a10fda8e87"
+    },
+    "runs/stage1_2/Full_LoopedCarry.pt": {
+      "bytes": 14622149,
+      "sha256": "32ca792d66f055f37627a2b9ca4b7446b1d2f06a18106ebace820d736f38fd28"
+    },
+    "runs/stage1_2/Ablation_ClampedStepEmb.pt": {
+      "bytes": 14622605,
+      "sha256": "0fcfcea6661da421bd90f72a29d691af389f354f461b5402c39a78b6602d15c8"
+    },
+    "runs/stage1_2/Ablation_NoShortConv.pt": {
+      "bytes": 15391205,
+      "sha256": "8d952d8e173a374bf48055d17525f9b63aa8320e2e22e83283acc37cd48ef12d"
+    },
+    "runs/stage1_2/Ablation_NonLooped.pt": {
+      "bytes": 31974709,
+      "sha256": "0730879e8da1bf9d4301022057c2dbc8932ffb8cfcef58b1bbf1068caad1f7ed"
+    },
+    "runs/stage1_2/HybridFix_CoreShortConv.pt": {
+      "bytes": 15135181,
+      "sha256": "51f5ede24dbfe8910ef5ba1992bc65ae1613f85d3fce00ce100888cb63693b74"
+    },
+    "runs/stage1_2/NoShortConv_FixedLogScale.pt": {
+      "bytes": 15393085,
+      "sha256": "b69334c008e314e0be3d9818ee93cd6bd6dbb60956774287f6e31a5d7074e58c"
+    },
+    "runs/stage1_2/NoShortConv_FixedLogScale_Adv10.pt": {
+      "bytes": 15393421,
+      "sha256": "6f4c7151478b6c3d5b57835fcb4aa88d4d9c7eea57d94a0da8e85ead8cc30d17"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, checkpoints, or manuscript, please cite it as below."
+type: software
+title: "Recurrent Depth Versus Discrete Diffusion for Exact Modular Arithmetic, Long Carries, and Composed Elliptic-Curve Operations"
+authors:
+  - family-names: "H."
+    given-names: Jace
+version: 0.1.0
+date-released: 2026-12-03
+keywords:
+  - modular arithmetic
+  - looped transformers
+  - discrete diffusion
+  - length generalization
+  - elliptic curve arithmetic

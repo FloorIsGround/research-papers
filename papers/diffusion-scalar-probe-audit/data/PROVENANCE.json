@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "audit_scope": "Statistical reanalysis, control-validity audit, and reproducibility assessment of recorded Stage 3 small-width ECDLP probe outputs. No model training, optimization, or scalar-recovery/prediction workflows are included.",
+  "source_snapshot": {
+    "description": "Upstream Stage 3 experimental snapshot (read-only)",
+    "git_head_commit": "54ae69f6597e47c746beab677618de7b84293531",
+    "working_tree_note": "All inspected Stage 3 files (RESULTS.md, runs/stage3/*, src/ec_looped_diffusion/*) were untracked/uncommitted in the upstream snapshot at capture time; integrity is pinned by SHA-256 hashes below.",
+    "access_mode": "read-only"
+  },
+  "copied_minimal_aggregate_inputs": [
+    {
+      "local_path": "data/stage3_results.json",
+      "source_relpath": "runs/stage3/stage3_results.json",
+      "sha256": "2b9e6684d92790cddcaa1332228397100404ca541d4f5fc454fc3e58ae6d7929",
+      "bytes": 10170
+    },
+    {
+      "local_path": "data/stage3_audit.json",
+      "source_relpath": "runs/stage3/stage3_audit.json",
+      "sha256": "34a5958b7d0296422e47211092319c40adaebd847e255fb98c30d14075ed8eb0",
+      "bytes": 2642
+    }
+  ],
+  "inspected_read_only_source_references": [
+    {
+      "source_relpath": "RESULTS.md",
+      "relevant_lines": "1-16, 71-99",
+      "sha256": "115b3bb98edf4dcaef1b3c6dd5dcf3d78a82510b983999c13829202cd952ee65"
+    },
+    {
+      "source_relpath": "src/ec_looped_diffusion/stage3_dlp_probes.py",
+      "sha256": "82d5cc30ca16770f8c7f8c265778baf76407a4d9bab52b94d0924ad35fcd56d3"
+    },
+    {
+      "source_relpath": "src/ec_looped_diffusion/stage3_audit_patch.py",
+      "sha256": "8a89abcd03010b52bbbf2065c7dd7bec96e83449a631605197112e3dba811017"
+    },
+    {
+      "source_relpath": "src/ec_looped_diffusion/curves.py",
+      "sha256": "771ceaf85053aa3e0becc7ca4cbfa5e4fb96fe85b82b6527aa6c4179643d0352"
+    },
+    {
+      "source_relpath": "src/ec_looped_diffusion/model.py",
+      "sha256": "22d8a75f68199c6445c30b2facadda8a2289a7a8fe37e544567932156bf7ab6b"
+    }
+  ],
+  "excluded_from_this_repository": [
+    "runs/stage3/joint_ladder.pt (14.6 MB model checkpoint; intentionally omitted to keep repository scoped to aggregate statistical audit)",
+    "All model training, inference, and scalar-prediction scripts from src/ec_looped_diffusion/"
+  ],
+  "missing_from_source_run_artifacts": [
+    "Per-instance predictions, logits, and ground-truth labels (p, n, G, Q, k, y_hat, p_hat) for all probes",
+    "Per-bit accuracies and empirical marginals for widths 12, 14, 16 (hard_prime_unseen) and all widths of null_shuffled, null_untrained, positive_control_smooth, and memorization_alarm_12b",
+    "Per-curve identifiers and per-curve accuracy/rank breakdowns (preventing curve-clustered standard errors and between-curve generalization inference from saved aggregates)",
+    "Per-instance halving-duel log-likelihood pairs (ll_true, ll_alt), tie counts, and per-bit M_x accuracies for Probe 2",
+    "Per-point hidden representations and out-of-sample residuals for Probe 3 (preventing uncertainty intervals on excess R^2)",
+    "Per-trial Pollard-rho step counts, censoring timestamps, and per-walk 16-partition visitation tables for Probe 4",
+    "Per-trial candidate ranks, tie counts, and realized subgroup orders d_i for Probe 5",
+    "Checkpoints and training logs for Null_ShuffledK, untrained_model, pos_model (smooth positive control), and mem_model (12-bit memorization alarm)"
+  ]
+}

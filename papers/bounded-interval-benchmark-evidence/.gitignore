@@ -1,0 +1,19 @@
+# Editable LaTeX sources and generated TeX fragments (kept locally, not tracked in git)
+paper/*.tex
+paper/*.bib
+outputs/*.tex
+
+# LaTeX intermediate build files
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/*.synctex.gz
+paper/*.toc
+
+# Python caches
+__pycache__/
+*.pyc

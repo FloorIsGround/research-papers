@@ -1,0 +1,7 @@
+# Pure Python standard library only (Python >= 3.10 tested on Python 3.12.3).
+# No third-party PyPI packages are required to reproduce all statistical
+# calculations, LaTeX tables, numeric macros, and plot data files.
+#
+# To compile paper/main.pdf from paper/main.tex, a standard TeX Live
+# installation with pdflatex, bibtex, latexmk, pgfplots, booktabs,
+# natbib, hyperref, microtype, amsmath, amsthm, and geometry is required.

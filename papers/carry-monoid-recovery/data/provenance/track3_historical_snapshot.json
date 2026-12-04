@@ -1,0 +1,369 @@
+{
+  "part_3a_finite_certificates": {
+    "cpu_fp32": {
+      "prefix_scan_49": {
+        "device": "cpu",
+        "dtype": "torch.float32",
+        "encoder_state": "24/24 (min_margin=2.460)",
+        "encoder_half": "24/24 (min_margin=0.699)",
+        "compose_pairs": "9/9 (min_margin=7.158)",
+        "compose_associativity": "27/27",
+        "decoder_bits": "16/16 (min_margin=2.539)",
+        "total_finite_decisions_certified": "49/49 (width-universal inductive certificate!)"
+      },
+      "montgomery_csa_32": {
+        "device": "cpu",
+        "dtype": "torch.float32",
+        "q_cell": "16/16 (min_margin=1.839)",
+        "csa_sum": "16/16 (min_margin=3.117)",
+        "csa_carry": "16/16 (min_margin=5.523)",
+        "total_finite_decisions_certified": "32/32 (81/81 combined with PrefixScanCell!)"
+      }
+    },
+    "cpu_bf16": {
+      "prefix_scan_49": {
+        "device": "cpu",
+        "dtype": "torch.bfloat16",
+        "encoder_state": "24/24 (min_margin=2.438)",
+        "encoder_half": "24/24 (min_margin=0.703)",
+        "compose_pairs": "9/9 (min_margin=7.148)",
+        "compose_associativity": "27/27",
+        "decoder_bits": "16/16 (min_margin=2.531)",
+        "total_finite_decisions_certified": "49/49 (width-universal inductive certificate!)"
+      },
+      "montgomery_csa_32": {
+        "device": "cpu",
+        "dtype": "torch.bfloat16",
+        "q_cell": "16/16 (min_margin=1.836)",
+        "csa_sum": "16/16 (min_margin=3.125)",
+        "csa_carry": "16/16 (min_margin=5.531)",
+        "total_finite_decisions_certified": "32/32 (81/81 combined with PrefixScanCell!)"
+      }
+    },
+    "cuda_fp32": {
+      "prefix_scan_49": {
+        "device": "cuda",
+        "dtype": "torch.float32",
+        "encoder_state": "24/24 (min_margin=2.460)",
+        "encoder_half": "24/24 (min_margin=0.699)",
+        "compose_pairs": "9/9 (min_margin=7.158)",
+        "compose_associativity": "27/27",
+        "decoder_bits": "16/16 (min_margin=2.539)",
+        "total_finite_decisions_certified": "49/49 (width-universal inductive certificate!)"
+      },
+      "montgomery_csa_32": {
+        "device": "cuda",
+        "dtype": "torch.float32",
+        "q_cell": "16/16 (min_margin=1.839)",
+        "csa_sum": "16/16 (min_margin=3.117)",
+        "csa_carry": "16/16 (min_margin=5.523)",
+        "total_finite_decisions_certified": "32/32 (81/81 combined with PrefixScanCell!)"
+      }
+    },
+    "cuda_bf16": {
+      "prefix_scan_49": {
+        "device": "cuda",
+        "dtype": "torch.bfloat16",
+        "encoder_state": "24/24 (min_margin=2.438)",
+        "encoder_half": "24/24 (min_margin=0.703)",
+        "compose_pairs": "9/9 (min_margin=7.148)",
+        "compose_associativity": "27/27",
+        "decoder_bits": "16/16 (min_margin=2.531)",
+        "total_finite_decisions_certified": "49/49 (width-universal inductive certificate!)"
+      },
+      "montgomery_csa_32": {
+        "device": "cuda",
+        "dtype": "torch.bfloat16",
+        "q_cell": "16/16 (min_margin=1.836)",
+        "csa_sum": "16/16 (min_margin=3.125)",
+        "csa_carry": "16/16 (min_margin=5.531)",
+        "total_finite_decisions_certified": "32/32 (81/81 combined with PrefixScanCell!)"
+      }
+    }
+  },
+  "part_3b_minimal_state_discovery": {
+    "K=2": {
+      "K": 2,
+      "restart_used": 0,
+      "train_s": 7.69,
+      "eval_zero_shot": {
+        "W12_exact": "99/512",
+        "W12_acc": 0.1934,
+        "W32_exact": "2/256",
+        "W32_acc": 0.0078,
+        "W256_exact": "0/256",
+        "W256_acc": 0.0,
+        "W256_ripple_kill_exact": "0/64"
+      },
+      "automaton_certificate": {
+        "K_capacity": 2,
+        "encoder_states_00_01_10_11": [
+          1,
+          1,
+          1,
+          0
+        ],
+        "init_state": 1,
+        "reachable_states": [
+          0,
+          1
+        ],
+        "reachable_assoc": "8/8",
+        "myhill_nerode_minimal_states": 2,
+        "quotient_assoc": "8/8",
+        "isomorphic_to_KPG_monoid": false,
+        "quotient_cayley_table": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "cayley_table": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    "K=3": {
+      "K": 3,
+      "restart_used": 2,
+      "train_s": 7.5,
+      "eval_zero_shot": {
+        "W12_exact": "512/512",
+        "W12_acc": 1.0,
+        "W32_exact": "256/256",
+        "W32_acc": 1.0,
+        "W256_exact": "256/256",
+        "W256_acc": 1.0,
+        "W256_ripple_kill_exact": "64/64"
+      },
+      "automaton_certificate": {
+        "K_capacity": 3,
+        "encoder_states_00_01_10_11": [
+          1,
+          0,
+          0,
+          2
+        ],
+        "init_state": 1,
+        "reachable_states": [
+          0,
+          1,
+          2
+        ],
+        "reachable_assoc": "27/27",
+        "myhill_nerode_minimal_states": 3,
+        "quotient_assoc": "27/27",
+        "isomorphic_to_KPG_monoid": true,
+        "quotient_cayley_table": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "cayley_table": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            2,
+            2
+          ]
+        ]
+      }
+    },
+    "K=4": {
+      "K": 4,
+      "restart_used": 0,
+      "train_s": 7.57,
+      "eval_zero_shot": {
+        "W12_exact": "512/512",
+        "W12_acc": 1.0,
+        "W32_exact": "256/256",
+        "W32_acc": 1.0,
+        "W256_exact": "256/256",
+        "W256_acc": 1.0,
+        "W256_ripple_kill_exact": "64/64"
+      },
+      "automaton_certificate": {
+        "K_capacity": 4,
+        "encoder_states_00_01_10_11": [
+          2,
+          1,
+          1,
+          0
+        ],
+        "init_state": 1,
+        "reachable_states": [
+          0,
+          1,
+          2
+        ],
+        "reachable_assoc": "27/27",
+        "myhill_nerode_minimal_states": 3,
+        "quotient_assoc": "27/27",
+        "isomorphic_to_KPG_monoid": true,
+        "quotient_cayley_table": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "cayley_table": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            0,
+            0,
+            3,
+            0
+          ]
+        ]
+      }
+    },
+    "K=5": {
+      "K": 5,
+      "restart_used": 0,
+      "train_s": 7.4,
+      "eval_zero_shot": {
+        "W12_exact": "512/512",
+        "W12_acc": 1.0,
+        "W32_exact": "256/256",
+        "W32_acc": 1.0,
+        "W256_exact": "256/256",
+        "W256_acc": 1.0,
+        "W256_ripple_kill_exact": "64/64"
+      },
+      "automaton_certificate": {
+        "K_capacity": 5,
+        "encoder_states_00_01_10_11": [
+          3,
+          0,
+          0,
+          4
+        ],
+        "init_state": 0,
+        "reachable_states": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "reachable_assoc": "64/64",
+        "myhill_nerode_minimal_states": 3,
+        "quotient_assoc": "27/27",
+        "isomorphic_to_KPG_monoid": true,
+        "quotient_cayley_table": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "cayley_table": [
+          [
+            0,
+            0,
+            2,
+            3,
+            2
+          ],
+          [
+            0,
+            2,
+            2,
+            3,
+            2
+          ],
+          [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            3,
+            0,
+            3,
+            3,
+            3
+          ],
+          [
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        ]
+      }
+    }
+  }
+}

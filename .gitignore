@@ -1,0 +1,25 @@
+# Python & environments
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# LaTeX sources & build artifacts (only compiled PDFs are tracked under paper/)
+paper/*.tex
+paper/*.bib
+paper/*.bbl
+paper/**/*.tex
+paper/**/*.bib
+paper/**/*.bbl
+*.aux
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# OS & editor clutter
+.DS_Store

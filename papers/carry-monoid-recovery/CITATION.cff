@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, verifier, or checkpoints, please cite this paper."
+type: software
+title: "Sum-Bit Supervised Recovery and Finite Homomorphism Certification of the Carry-Transfer Monoid in Parallel-Prefix Neural Adders"
+authors:
+  - family-names: "H."
+    given-names: "Jace"
+date-released: "2026-12-03"
+repository-artifact: "https://huggingface.co/FloorIsAwake/carry-monoid-recovery"
+preferred-citation:
+  type: article
+  title: "Sum-Bit Supervised Recovery and Finite Homomorphism Certification of the Carry-Transfer Monoid in Parallel-Prefix Neural Adders"
+  authors:
+    - family-names: "H."
+      given-names: "Jace"
+  year: 2026

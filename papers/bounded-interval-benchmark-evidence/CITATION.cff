@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you cite this working paper or its reproducible statistical audit, please use the metadata below."
+type: article
+title: "Statistical Audit and Probabilistic Bounds for Recorded Bounded-Interval Collision-Search Benchmarks"
+authors:
+  - family-names: "H."
+    given-names: "Jace"
+date-released: "2026-12-03"
+keywords:
+  - "discrete logarithm problem"
+  - "bounded-interval collision search"
+  - "statistical audit"
+  - "bootstrap inference"
+  - "competing risks"
+  - "reproducible benchmarks"
