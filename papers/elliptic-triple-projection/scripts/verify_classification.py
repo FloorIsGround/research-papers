@@ -84,6 +84,19 @@ def e_mul(x: tuple[int, int], y: tuple[int, int]) -> tuple[int, int]:
     return (a * c - b * d, a * d + b * c - b * d)
 
 
+def e_sub(x: tuple[int, int], y: tuple[int, int]) -> tuple[int, int]:
+    return (x[0] - y[0], x[1] - y[1])
+
+
+def e_neg(x: tuple[int, int]) -> tuple[int, int]:
+    return (-x[0], -x[1])
+
+
+def e_conj(x: tuple[int, int]) -> tuple[int, int]:
+    # conj(a + b*w) = a + b*(-1 - w) = (a - b) - b*w
+    return (x[0] - x[1], -x[1])
+
+
 def e_norm(x: tuple[int, int]) -> int:
     a, b = x
     return a * a - a * b + b * b
@@ -119,6 +132,61 @@ def audit_eisenstein_36_norms() -> dict[str, Any]:
             prime_support.update(factorint(n).keys())
     require(prime_support == {2, 3, 7, 13, 19}, f"Unexpected prime support: {prime_support}")
 
+    # Exact coefficient-pair regression checks for Lemma 4.1, Table 1, and Theorem 4.2
+    one = (1, 0)
+    w = (0, 1)
+    w2 = (-1, -1)
+    pi7 = (2, -1)
+    bpi7 = e_conj(pi7)       # 3 + w
+    pi13 = (3, -1)
+    bpi13 = e_conj(pi13)     # 4 + w
+    pi19 = (3, -2)
+    bpi19 = e_conj(pi19)     # 5 + 2w
+
+    def z_uv(u: tuple[int, int], v: tuple[int, int]) -> tuple[int, int]:
+        return e_add(one, e_add(e_mul((2, 0), u), e_mul(v, one_minus_w)))
+
+    identity_specs = [
+        # Lemma 4.1(a)
+        ("lemma4.1a_pair1", z_uv(w, e_neg(w)), (0, 0)),
+        ("lemma4.1a_pair2", z_uv(w2, w), (0, 0)),
+        # Lemma 4.1(c) & Table 1 norm 19
+        ("lemma4.1c_norm19_1", z_uv(e_neg(w), one), e_mul(e_neg(w), bpi19)),
+        ("lemma4.1c_norm19_1_coeff", z_uv(e_neg(w), one), (2, -3)),
+        ("lemma4.1c_norm19_2", z_uv(e_neg(w2), e_neg(w2)), e_mul(e_neg(w2), pi19)),
+        ("lemma4.1c_norm19_2_coeff", z_uv(e_neg(w2), e_neg(w2)), (5, 3)),
+        # Lemma 4.1(d) & Table 1 norm 13, 7, 21
+        ("lemma4.1d_norm13_1", z_uv(e_neg(w), e_neg(w2)), pi13),
+        ("lemma4.1d_norm13_2", z_uv(e_neg(w2), one), bpi13),
+        ("lemma4.1d_norm7_1", z_uv((-1, 0), (-1, 0)), e_neg(pi7)),
+        ("lemma4.1d_norm7_2", z_uv((-1, 0), w2), e_neg(bpi7)),
+        ("lemma4.1d_norm7_3_minus1_minus3w", z_uv(e_neg(w), w2), e_mul(e_neg(w), pi7)),
+        ("lemma4.1d_norm7_3_coeff", z_uv(e_neg(w), w2), (-1, -3)),
+        ("lemma4.1d_norm7_4_2_plus3w", z_uv(e_neg(w2), (-1, 0)), e_mul(e_neg(w2), bpi7)),
+        ("lemma4.1d_norm7_4_coeff", z_uv(e_neg(w2), (-1, 0)), (2, 3)),
+        ("lemma4.1d_norm21_1", z_uv(one, one), e_mul(one_minus_w, bpi7)),
+        ("lemma4.1d_norm21_2", z_uv(one, e_neg(w2)), e_mul(e_sub(one, w2), pi7)),
+        # Theorem 4.2 Type III: 1 - w - eps
+        ("thm4.2_type3_pi7", e_sub(one_minus_w, (-1, 0)), pi7),
+        ("thm4.2_type3_1_minus2w", e_sub(one_minus_w, w), e_mul(e_neg(w), bpi7)),
+        ("thm4.2_type3_1_minus2w_coeff", e_sub(one_minus_w, w), (1, -2)),
+        # Theorem 4.2 Type IV Step 1 norm-{1,4} case
+        ("thm4.2_type4_step1_1_plus2w", e_add(one, e_mul((2, 0), w)), e_mul(w, one_minus_w)),
+        ("thm4.2_type4_step1_1_plus2w2", e_add(one, e_mul((2, 0), w2)), e_mul(e_neg(w), one_minus_w)),
+        # Theorem 4.2 Type IV Step 1 norm-{3,4} case
+        ("thm4.2_type4_step1_34a", e_add((2, 0), e_sub(w, one)), e_neg(w2)),
+        ("thm4.2_type4_step1_34b", e_add((2, 0), e_sub(w2, one)), e_neg(w)),
+        # Theorem 4.2 Type IV Step 2 & Step 4
+        ("thm4.2_type4_step2_bpi7", e_sub((2, 0), e_mul(w, one_minus_w)), e_mul(e_neg(w), bpi7)),
+        ("thm4.2_type4_step2_pi7", e_sub((2, 0), e_mul(e_neg(w), one_minus_w)), e_mul(e_neg(w2), pi7)),
+        ("thm4.2_type4_step4_pi19", e_sub((2, -2), (-1, 0)), pi19),
+        ("thm4.2_type4_step4_bpi19", e_sub((2, -2), w), e_mul(e_neg(w), bpi19)),
+    ]
+    verified_identities = []
+    for label, lhs, rhs in identity_specs:
+        require(lhs == rhs, f"Proof identity mismatch [{label}]: {lhs} != {rhs}")
+        verified_identities.append({"id": label, "value_a_plus_bw": [lhs[0], lhs[1]], "norm": e_norm(lhs)})
+
     return {
         "total_pairs": 36,
         "norm_counts": {str(k): v for k, v in actual_counts.items()},
@@ -128,6 +196,8 @@ def audit_eisenstein_36_norms() -> dict[str, Any]:
         "norm_13_pairs": by_norm[13],
         "norm_19_pairs": by_norm[19],
         "norm_21_pairs": by_norm[21],
+        "proof_identity_checks_passed": len(verified_identities),
+        "proof_identity_checks": verified_identities,
     }
 
 
@@ -464,8 +534,24 @@ def universal_orbit_sum_histogram(
     return dict(sorted(hist.items())), total_triples_check, nonempty_fibers
 
 
+def build_negation_orbits_from_curve(res: dict[str, Any]) -> list[list[int]]:
+    """Construct the exact {+1, -1} negation orbits on E(F_p)."""
+    N = res["N"]
+    visited = [False] * N
+    orbits: list[list[int]] = []
+    for i in range(N):
+        if visited[i]:
+            continue
+        j = res["neg_idx"][i]
+        orb = sorted({i, j})
+        for idx in orb:
+            visited[idx] = True
+        orbits.append(orb)
+    return orbits
+
+
 def build_mu6_orbits_from_curve(res: dict[str, Any]) -> list[list[int]]:
-    """Construct the exact Aut_{F_p}(E, O) orbits on E(F_p) directly from the group automorphism."""
+    """Construct the exact Aut_{F_p}(E, O) orbits on a j=0 curve E(F_p) directly from the group automorphism."""
     p = res["p"]
     pts = res["pts"]
     N = res["N"]
@@ -495,17 +581,7 @@ def build_mu6_orbits_from_curve(res: dict[str, Any]) -> list[list[int]]:
         return orbits
     else:
         # p == 2 mod 3: Aut_{F_p}(E, O) = {+1, -1}
-        visited = [False] * N
-        orbits = []
-        for i in range(N):
-            if visited[i]:
-                continue
-            j = res["neg_idx"][i]
-            orb = sorted({i, j})
-            for idx in orb:
-                visited[idx] = True
-            orbits.append(orb)
-        return orbits
+        return build_negation_orbits_from_curve(res)
 
 
 def verify_abstract_module(
@@ -635,9 +711,13 @@ def main() -> None:
     )
     args = parser.parse_args()
 
-    print("=== 1. Eisenstein 36-norm audit ===", flush=True)
+    print("=== 1. Eisenstein 36-norm & proof-identity audit ===", flush=True)
     norm_audit = audit_eisenstein_36_norms()
-    print(f"  Verified all 36 norms; prime support = {norm_audit['prime_support']}", flush=True)
+    print(
+        f"  Verified all 36 norms (prime support = {norm_audit['prime_support']}) "
+        f"and {norm_audit['proof_identity_checks_passed']} exact Z[omega] proof identities.",
+        flush=True,
+    )
 
     print("\n=== 2. Coordinate Engine: ALL j=0 curves over F_p (7 <= p <= 380, p == 1 mod 3, gcd(N, 6) == 1) ===", flush=True)
     mod1_coprime6_records = []
@@ -758,18 +838,28 @@ def main() -> None:
     regression_records = []
     for a, b, p, note in regression_specs:
         res = analyze_curve_fp(a, b, p)
-        orbits = None
         if a == 0:
             orbits = build_mu6_orbits_from_curve(res)
-            hist_os, total_os, im_os = universal_orbit_sum_histogram(res["N"], res["add_tab"], orbits)
-            require(
-                hist_os == res["hist_x3"],
-                f"Orbit-sum cross-check failed on {note}: {hist_os} vs {res['hist_x3']}",
-            )
-            require(
-                total_os == res["total_triples"] and im_os == res["im_pi_x3"],
-                f"Orbit-sum conservation failed on {note}",
-            )
+            target_hist = res["hist_x3"]
+            target_im = res["im_pi_x3"]
+            orbit_proj = "pi_x3"
+        else:
+            # General j != 0 curve: Aut = {+1, -1}, cross-check negation orbits against pi_x
+            orbits = build_negation_orbits_from_curve(res)
+            target_hist = res["hist_x"]
+            target_im = res["im_pi_x"]
+            orbit_proj = "pi_x"
+
+        hist_os, total_os, im_os = universal_orbit_sum_histogram(res["N"], res["add_tab"], orbits)
+        require(
+            hist_os == target_hist,
+            f"Orbit-sum ({orbit_proj}) cross-check failed on {note}: {hist_os} vs {target_hist}",
+        )
+        require(
+            total_os == res["total_triples"] and im_os == target_im,
+            f"Orbit-sum ({orbit_proj}) conservation failed on {note}",
+        )
+
         # Also verify 3 | N <=> b is square mod p for j=0, p == 1 mod 3
         if a == 0 and p % 3 == 1:
             is_sq = pow(b, (p - 1) // 2, p) == 1
@@ -787,12 +877,21 @@ def main() -> None:
             "s13": res["s13"],
             "s19": res["s19"],
             "total_triples": res["total_triples"],
+            "im_pi_x": res["im_pi_x"],
             "im_pi_x3": res["im_pi_x3"],
             "hist_x": {str(k): v for k, v in res["hist_x"].items()},
             "hist_x3": {str(k): v for k, v in res["hist_x3"].items()},
-            "orbit_sum_verified": (a == 0),
+            "orbit_sum_projection": orbit_proj,
+            "orbit_sum_verified": True,
         })
-    print(f"  Verified {len(regression_records)} regression/torsion curves (100% dual-engine match).", flush=True)
+    dual_verified_total = sum(1 for r in regression_records if r["orbit_sum_verified"])
+    dual_verified_x3 = sum(1 for r in regression_records if r["orbit_sum_verified"] and r["orbit_sum_projection"] == "pi_x3")
+    dual_verified_x = sum(1 for r in regression_records if r["orbit_sum_verified"] and r["orbit_sum_projection"] == "pi_x")
+    print(
+        f"  Verified {dual_verified_total}/{len(regression_records)} regression/torsion curves via dual engines "
+        f"({dual_verified_x3} j=0 under pi_x3, {dual_verified_x} j!=0 under pi_x).",
+        flush=True,
+    )
 
     print("\n=== 5. Non-prime extension field F_25 (supersingular j=0 curves) ===", flush=True)
     f25_records = verify_f25_extension()
@@ -870,7 +969,11 @@ def main() -> None:
             "observed_s7_s13_s19_combinations": {str(k): v for k, v in sorted(s_combos.items())},
             "j0_p2mod3_curves_verified": mod2_count,
             "j0_p1mod3_div6_curves_verified": div6_checked,
-            "regression_and_torsion_curves_dual_verified": len(regression_records),
+            "regression_and_torsion_curves_dual_verified": dual_verified_total,
+            "regression_and_torsion_curves_total": len(regression_records),
+            "regression_orbit_sum_pi_x3_verified": dual_verified_x3,
+            "regression_orbit_sum_pi_x_verified": dual_verified_x,
+            "proof_identities_verified": norm_audit["proof_identity_checks_passed"],
             "f25_extension_curves_verified": len(f25_records),
             "abstract_Z_omega_modules_verified": len(module_records),
         },
